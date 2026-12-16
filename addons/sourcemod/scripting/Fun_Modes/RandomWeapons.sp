@@ -400,7 +400,7 @@ void RandomWeapons_GiveAll()
 
 bool RandomWeapons_Locked(int client)
 {
-	return THIS_MODE_INFO.isOn && g_bRW_Lock && g_bRW_Has[client] && IsClientInGame(client) && ZR_IsClientHuman(client);
+	return THIS_MODE_INFO.isOn && g_bRW_Lock && g_bRW_Has[client] && IsClientInGame(client) && IsPlayerAlive(client) && ZR_IsClientHuman(client);
 }
 
 public void OnBuyCommand_RandomWeapons(int client, const char[] weapon, Action &result)
